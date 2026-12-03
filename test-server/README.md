@@ -1,7 +1,7 @@
 # BlockProtect-Testserver
 
 1. Führe im Projektordner `.\gradlew.bat clean build` mit JDK 25 aus. Gradle kopiert das Plugin nach `test-server/plugins/BlockProtect.jar`.
-2. Lade [Paper 26.3 Build 273](https://papermc.io/downloads/paper?version=26.3) herunter und lege `paper-26.3-273.jar` in diesem Ordner ab.
+2. Lade [Paper 26.3 Build 273](https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar) herunter und lege `paper-26.3-273.jar` in diesem Ordner ab.
 3. Lies die [Minecraft-EULA](https://aka.ms/MinecraftEULA) und setze nach Zustimmung `eula=true` in `eula.txt`.
 4. Starte `start-test-server.ps1` mit Java 25.
 5. Gib in der Serverkonsole `op <deinSpielername>` ein und verbinde dich lokal mit `localhost:25565`.
