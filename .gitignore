@@ -6,6 +6,9 @@ versions/
 test-server/cache/
 test-server/libraries/
 test-server/versions/
+test-server/paper*.jar
+test-server/plugins/BlockProtect.jar
+test-server/plugins/AzubiCore-*.jar
 test-server/world/
 test-server/world_nether/
 test-server/world_the_end/

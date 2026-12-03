@@ -1,8 +1,14 @@
 $serverRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location -LiteralPath $serverRoot
 
-if (-not (Test-Path -LiteralPath '.\paper.jar')) {
-    Write-Error 'paper.jar fehlt. Baue das Projekt erneut oder lade Paper 26.2 herunter.'
+$paperJar = '.\paper-26.3-273.jar'
+if (-not (Test-Path -LiteralPath $paperJar -PathType Leaf)) {
+    Write-Error 'paper-26.3-273.jar fehlt. Siehe test-server/README.md.'
+    exit 1
+}
+
+if (-not (Test-Path -LiteralPath '.\plugins\BlockProtect.jar' -PathType Leaf)) {
+    Write-Error 'BlockProtect.jar fehlt. Fuehre gradlew.bat clean build im Projektordner aus.'
     exit 1
 }
 
@@ -12,5 +18,5 @@ if ($eula -notmatch '(?m)^eula=true\s*$') {
     exit 1
 }
 
-& java -Xms1G -Xmx2G -jar '.\paper.jar' --nogui
+& java -Xms1G -Xmx2G -jar $paperJar --nogui
 

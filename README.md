@@ -1,10 +1,10 @@
 # BlockProtect
 
-BlockProtect ist ein modularer Griefing-Audit für Paper 26.2. Es speichert Ereignisse asynchron in SQLite und hält die Laufzeitkonfiguration als unveränderlichen Snapshot, sodass Einstellungen während des laufenden Betriebs wirksam werden.
+BlockProtect ist ein modularer Griefing-Audit für Paper 26.3. Es speichert Ereignisse asynchron in SQLite und hält die Laufzeitkonfiguration als unveränderlichen Snapshot, sodass Einstellungen während des laufenden Betriebs wirksam werden.
 
 ## Build
 
-Voraussetzung: Java 25 und Gradle 9+.
+Voraussetzung ist JDK 25.
 
 ```powershell
 .\gradlew.bat clean build
@@ -14,13 +14,7 @@ Das fertige Plugin liegt danach in `build/libs/BlockProtect-0.1.0.jar`. Für den
 
 ## Testserver
 
-`test-server/paper.jar` ist Paper 26.2 Build 121. Der Server benötigt Java 25. Vor dem ersten Start muss die Minecraft-EULA gelesen und `test-server/eula.txt` manuell auf `eula=true` gesetzt werden. Danach startet:
-
-```powershell
-.\test-server\start-test-server.ps1
-```
-
-Der Testserver ist absichtlich nur für lokale Tests konfiguriert (`online-mode=false`, `spawn-protection=0`). Er darf nicht öffentlich erreichbar gemacht werden.
+Die [Testserver-Anleitung](test-server/README.md) beschreibt den Download von Paper 26.3 Build 273 und den lokalen Start.
 
 ## Ingame-Steuerung
 
